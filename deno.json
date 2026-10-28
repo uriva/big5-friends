@@ -1,6 +1,6 @@
 {
-  "deploy": {
-    "org": "uriva",
-    "app": "big5-friends"
+  "tasks": {
+    "build": "npm run build",
+    "deploy": "npm run build && npx wrangler deploy"
   }
 }
