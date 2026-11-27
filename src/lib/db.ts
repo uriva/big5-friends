@@ -8,6 +8,8 @@ const APP_ID =
 export const db = init({
   appId: APP_ID,
   schema,
+  apiURI: "https://api.instantdb.uriv.me",
+  websocketURI: "wss://api.instantdb.uriv.me/runtime/session",
 });
 
 export { id };
